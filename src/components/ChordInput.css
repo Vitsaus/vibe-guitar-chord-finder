@@ -1,0 +1,43 @@
+.chord-input-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: stretch;
+  width: 100%;
+}
+
+.chord-input {
+  padding: 12px 20px;
+  font-size: 18px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  width: 100%;
+  transition: border-color 0.3s;
+  font-family: inherit;
+  resize: vertical;
+}
+
+.chord-input:focus {
+  outline: none;
+  border-color: #4CAF50;
+}
+
+.chord-button {
+  padding: 12px 24px;
+  font-size: 18px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  font-weight: 600;
+}
+
+.chord-button:hover {
+  background-color: #45a049;
+}
+
+.chord-button:active {
+  transform: translateY(1px);
+}
